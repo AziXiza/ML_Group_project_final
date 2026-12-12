@@ -20,7 +20,9 @@ The demo was shared using Gradio's temporary public link (`share=True`), which e
 #### Option 2: Run Locally
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/AziXiza/ML_Group_project_final.git](https://github.com/AziXiza/ML_Group_project_final.git)
+   git clone https://github.com/AziXiza/ML_Group_project_final.git
+   ```
+   ```bash
    cd ML_Group_project_final
    ```
 2. **Install dependencies and Jupyter:**
