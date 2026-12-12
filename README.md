@@ -3,7 +3,7 @@ A repository for **Basics of Machine Learning** course group project.
 **Project name:** Unsupervised clustering of tumors
 
 This group project was created for "Machine Learning: Theory and Application" course. The team members are as following : 
-- **(Azizxodjayeva Azizaxon** (team leader)
+- **Azizxodjayeva Azizaxon** (team leader)
 - **Rakhimova Zarnigor** 
 - **Aliyeva Diyorabonu**
 - **Ibragimova Muslima**
